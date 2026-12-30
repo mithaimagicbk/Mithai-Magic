@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Mithai Magic</title>
+<meta name="description" content="Call, WhatsApp, email or visit Mithai Magic in Charholi Budruk, Pune.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="contact">
+<main>
+<section class="hero compact"><div class="wrap"><h1>Contact Us</h1><p>Visit the counter, call us or send a message.</p></div></section>
+<section class="wrap contacts">
+<div class="card"><i class="fa-solid fa-location-dot"></i><h3>Store Address</h3><p>Mithai Magic, Charholi Budruk, Pune, Maharashtra - 412105</p></div>
+<div class="card"><i class="fa-solid fa-phone"></i><h3>Call Directly</h3><p><a href="tel:+919637493711">+91 9637493711</a></p><p><a href="https://wa.me/919637493711" target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>
+<div class="card"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p><a href="mailto:mithaimagicbk@gmail.com">mithaimagicbk@gmail.com</a></p></div>
+<div class="card"><i class="fa-solid fa-clock"></i><h3>Operating Hours</h3><p>Monday – Sunday<br>7:00 AM – 10:00 PM</p></div>
+</section>
+<section class="wrap"><form id="contactForm" class="card form">
+<h2>Quick Direct Message</h2>
+<label>Name<input name="name" required maxlength="60" autocomplete="name"></label>
+<label>Mobile Number<input name="phone" type="tel" required pattern="[0-9]{10}" maxlength="10" inputmode="numeric" title="Enter 10 digits"></label>
+<label>Message<textarea name="message" rows="4" required maxlength="500"></textarea></label>
+<button class="btn green"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</button>
+</form></section>
+</main>
+</body>
+</html>

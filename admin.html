@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff Portal | Mithai Magic</title>
+<meta name="description" content="Owner portal.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-page="admin">
+<header class="nav"><div class="wrap bar"><a class="brand" href="index.html"><span class="mono">MM</span><span><b>MITHAI MAGIC</b><small>Magic In Every Bite</small></span></a><button id="logout" class="btn gold" hidden>Log out</button></div></header>
+<main class="wrap">
+<form id="loginForm" class="card form login" hidden>
+<h1>Staff Login</h1>
+<label>Email<input name="email" type="email" required autocomplete="username"></label>
+<label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+<button class="btn maroon">Log in</button>
+<p id="loginMsg" class="bad" role="alert" hidden></p>
+</form>
+<div id="dashboard" class="panels" hidden>
+<section><h2>Incoming Orders</h2>
+<button id="soundBtn" class="btn line"><i class="fa-solid fa-bell"></i> Test / enable sound</button>
+<audio id="chime" preload="auto"></audio>
+<div id="orders"></div></section>
+<section><form id="itemForm" class="card form">
+<h2>Upload New Item</h2>
+<label>Item Name<input name="name" type="text" required maxlength="60"></label>
+<label>Rate / Price with Unit<input name="rate" type="text" required maxlength="30" pattern="[^0-9]*[0-9].*" title="Start with the price, e.g. 600 / kg"></label>
+<label>Photo<input name="photo" type="file" accept="image/*" required></label>
+<label>Short Description<textarea name="description" rows="3" required maxlength="160"></textarea></label>
+<button class="btn maroon">Upload item</button>
+<p id="itemMsg" role="status"></p>
+</form>
+<h2>Active Items</h2><div id="items"></div></section>
+</div>
+</main>
+</body>
+</html>
